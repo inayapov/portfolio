@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Anaya — Full Stack Developer</title>
+<style>
+  :root{--blue:#2563eb;--blue-dark:#1d4ed8;--ink:#0f172a;--slate:#475569;--line:#e2e8f0;--soft:#eff6ff}
+  *{box-sizing:border-box}
+  body{margin:0;color:var(--ink);background:#f8fafc;font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.6}
+  .wrap{max-width:880px;margin:0 auto;background:#fff;box-shadow:0 1px 30px rgba(15,23,42,.06)}
+  a{color:var(--blue-dark);text-decoration:none}
+  .hero{background:linear-gradient(135deg,#eff6ff,#dbeafe);border-bottom:1px solid var(--line);padding:48px 40px}
+  .eyebrow{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blue-dark);background:#fff;border:1px solid #bfdbfe;padding:4px 12px;border-radius:999px}
+  h1{font-size:42px;line-height:1.1;margin:14px 0 6px;letter-spacing:-.02em}
+  .tagline{font-size:18px;color:var(--slate);margin:0 0 18px;max-width:60ch}
+  .links{display:flex;flex-wrap:wrap;gap:10px}
+  .links a{background:var(--blue);color:#fff;padding:8px 16px;border-radius:8px;font-weight:600;font-size:14px}
+  .links a:hover{background:var(--blue-dark)}
+  .meta{margin:14px 0 0;color:var(--slate);font-size:14px}
+  .body{padding:8px 40px 36px}
+  section{padding:26px 0;border-bottom:1px solid var(--line)}
+  section:last-child{border-bottom:none}
+  h2{font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--blue-dark);margin:0 0 16px;padding-left:14px;position:relative}
+  h2::before{content:"";position:absolute;left:0;top:2px;bottom:2px;width:4px;border-radius:4px;background:var(--blue)}
+  .summary{margin:0;color:var(--slate);max-width:75ch}
+  .skills{display:grid;gap:16px}
+  .skillgroup h3{font-size:14px;margin:0 0 8px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{background:var(--soft);color:var(--blue-dark);border:1px solid #bfdbfe;padding:5px 12px;border-radius:999px;font-size:13px;font-weight:600}
+  .chip.sm{font-size:12px;padding:3px 10px}
+  .exp{border-left:3px solid #bfdbfe;padding-left:18px;margin-bottom:18px}
+  .exp-head,.edu{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .exp h3{font-size:17px;margin:0}
+  .company{margin:2px 0 0;color:var(--blue-dark);font-weight:600;font-size:14px}
+  .period{color:var(--slate);font-size:13px;white-space:nowrap}
+  ul{margin:10px 0 0;padding-left:18px;color:var(--slate)}
+  li{margin:4px 0}
+  .projects{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+  .card{border:1px solid var(--line);border-radius:12px;padding:18px;display:flex;flex-direction:column;box-shadow:0 1px 2px rgba(15,23,42,.04)}
+  .card h3{margin:0;font-size:17px}
+  .card .sub{margin:4px 0 10px;color:var(--slate);font-size:14px}
+  .card-actions{display:flex;gap:8px;margin-top:auto;padding-top:12px}
+  .btn{background:var(--blue);color:#fff!important;padding:7px 14px;border-radius:8px;font-size:13px;font-weight:600}
+  .btn:hover{background:var(--blue-dark)}
+  .btn.ghost{background:#fff;color:var(--blue-dark)!important;border:1px solid #bfdbfe}
+  .edu h3{margin:0;font-size:15px}
+  .school{margin:2px 0 0;color:var(--slate);font-size:14px}
+  .edu{margin-bottom:10px}
+  footer{text-align:center;padding:20px;color:var(--slate);font-size:12px;border-top:1px solid var(--line)}
+  @media(max-width:560px){.hero,.body{padding-left:22px;padding-right:22px}h1{font-size:32px}}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <span class="eyebrow">Full Stack Developer</span>
+      <h1>Anaya</h1>
+      <p class="tagline">Committed Software Engineer</p>
+      <div class="links"><a href="mailto:anuforsure1@gmail.com">Email</a><a href="https://inayapov.github.io/festivalsWeb/" target="_blank" rel="noreferrer">Website</a><a href="https://github.com/inayapov" target="_blank" rel="noreferrer">GitHub</a><a href="https://www.linkedin.com/in/anaya-adnan-61636941b?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_ios" target="_blank" rel="noreferrer">LinkedIn</a></div>
+      <p class="meta">Pakistan, Karachi  ·  923282038789</p>
+    </header>
+    <main class="body">
+      <section><h2>About</h2><p class="summary">I am a dedicated software engineering student with a strong passion for technical skills and continuous learning. My goal is to become a successful software engineer and use my knowledge to make a positive contribution to society. I am committed to both my religious and academic education and strive to excel in both. I am a self-learner with experience in various programming languages and technologies.</p></section>
+      <section><h2>Skills</h2><div class="skills">
+        <div class="skillgroup">
+          <h3>Programming Languages</h3>
+          <div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">C/C++</span><span class="chip">Java</span></div>
+        </div>
+        <div class="skillgroup">
+          <h3>Databases</h3>
+          <div class="chips"><span class="chip">MySQL Database</span></div>
+        </div>
+        <div class="skillgroup">
+          <h3>Tools and Technologies</h3>
+          <div class="chips"><span class="chip">Git &amp; GitHub</span></div>
+        </div>
+        <div class="skillgroup">
+          <h3>Soft Skills</h3>
+          <div class="chips"><span class="chip">Problem Solving</span><span class="chip">Teamwork &amp; Communication</span><span class="chip">Time Management</span></div>
+        </div></div></section>
+      <section><h2>Experience</h2>
+        <div class="exp">
+          <div class="exp-head">
+            <div>
+              <h3>Self Learner</h3>
+              <p class="company"></p>
+            </div>
+            
+          </div>
+          <ul><li>Developed strong programming skills through self-study</li><li>Gained experience in various programming languages and technologies</li><li>Improved problem-solving skills through continuous practice</li></ul>
+        </div></section>
+      <section><h2>Projects</h2><div class="projects">
+        <article class="card">
+          <h3>Festivals Website</h3>
+          <p class="sub">A website created using HTML, CSS, and JavaScript</p>
+          <div class="chips"><span class="chip sm">HTML</span><span class="chip sm">CSS</span><span class="chip sm">JavaScript</span></div>
+          <ul><li>Designed and developed a user-friendly website</li><li>Implemented responsive design using CSS</li><li>Added interactive features using JavaScript</li></ul>
+          <div class="card-actions">
+            <a class="btn" href="https://festivals1.netlify.app" target="_blank" rel="noreferrer">Live Demo ↗</a>
+            
+          </div>
+        </article></div></section>
+      <section><h2>Education</h2>
+        <div class="edu">
+          <div>
+            <h3>O Levels</h3>
+            <p class="school"></p>
+          </div>
+          
+        </div>
+        <div class="edu">
+          <div>
+            <h3>Software Engineering</h3>
+            <p class="school">Aptech</p>
+          </div>
+          
+        </div></section>
+    </main>
+    <footer>© Anaya — built with AI Workfolio Builder</footer>
+  </div>
+</body>
+</html>
